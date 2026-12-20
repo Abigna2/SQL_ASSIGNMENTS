@@ -35,7 +35,7 @@ insert into OrderItems (order_item_id, order_id, product_id, quantity) values (1
 																			                                        (2, 202, 102, 1),
 																			                                        (3, 203, 103, 2);
 select * from OrderItems;		
-														
+
 -- trying cases which won't run- 
 -- 1. Table Users violations- Violates Primary key and unique constraint
 insert into Users (user_id, email) values (1, 'abigna@gmail.com'); 
@@ -51,9 +51,9 @@ insert into Orders (order_id, user_id, order_total) values (204, 999, 500.00);
  insert into Orders (order_id, user_id, order_total) values (205, 1, NULL);
  
 
--- 4 table orderItems violations - Violates check 
+-- 4 table orderItems violations - Violates check>0
 insert into OrderItems (order_item_id, order_id, product_id, quantity) values (6, 201, 101, 0);
  
-
+-- Violates primary key duplictates-
 insert into OrderItems (order_item_id, order_id, product_id, quantity) values (1, 201, 102, 2);
  
